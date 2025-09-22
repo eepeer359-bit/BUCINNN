@@ -1,0 +1,157 @@
+Code
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dear Future Wife</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .dark .bg-white { background-color: #1a202c; }
+        .dark .text-gray-800 { color: #e2e8f0; }
+        .dark .bg-gray-100 { background-color: #2d3748; }
+        .dark .hover\:bg-gray-200:hover { background-color: #4a5568; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-200">
+
+    <!-- Header & Dark Mode Toggle -->
+    <header class="p-4 flex justify-end">
+        <button id="theme-toggle" class="p-2 rounded-full text-gray-600 hover:text-gray-800 dark:text-gray-400 dark:hover:text-white transition-colors duration-300">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.364l-1.591 1.591M21 12h-2.25m-.364 6.364l-1.591-1.591M12 18.75V21m-4.636-.364l1.591-1.591M3 12H5.25m-.364-6.364l1.591 1.591M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+        </button>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-24 max-w-4xl">
+
+        <!-- Hero Section -->
+        <section class="text-center mb-12 md:mb-20">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4 text-blue-600 dark:text-blue-400">
+                Dear Future Wife
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+You may deem this as cringe or desperate, but me at 10:05 pm with a flu, sore throat and a cough on a sunday makes me want to pre-appreciate how patient my future wife will have to be to put up with me lol.
+            </p>
+        </section>
+
+        <!-- Main Content -->
+        <section class="space-y-12 md:space-y-20">
+
+            <!-- Section 1: The Journey -->
+            <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-lg p-8 md:p-12">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
+                    <img src="uploaded:f9557df7-3474-4b8a-acdf-469f5b68a82b.jpg-96fd2f4d-0fc9-4d8a-b58f-3c425c4cc3dc" alt="A person walking down a path" class="rounded-2xl w-full md:w-1/2">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-4 text-center md:text-left">Slowly.. but surely..</h2>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-center md:text-left">
+                     If it isn't obvious, I'm not in the current position to be called "Perfect" In my current position as a teenager. My english sucks ass, I'm  praying on my knees to get accepted into engineering, plus I still need to work on my personality, A LOT. But, time will tell, until i get the land cruiser i've been dreaming and drooling about, a house plus possibly 2 beutiful kids, I shall wait for what my future await and share with "You".
+        
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: My Hopes -->
+            <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-lg p-8 md:p-12">
+                <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                    <img src="https://placehold.co/400x400/E2E8F0/A0AEC0?text=Hope+and+Dreams" alt="A hopeful sunrise" class="rounded-2xl w-full md:w-1/2">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-4 text-center md:text-left">What could possibly awaits us?</h2>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-center md:text-left">
+                            My dreams aren't just about my career or buying a land cruiser. They are about the life we will build together, I dream of simple yet delicate moments such as laughing over morning coffee, supporting each other through challenges, and exploring the world side by side. I hope to create an atomosphere where you feel safe, cherished, and free to be your most authentic self when coming home.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: For You -->
+            <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-lg p-8 md:p-12">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
+                    <img src="uploaded:IMG_0499.jpg-2cde143b-346d-408e-8853-63ec94bd4095" alt="Two hands holding a single flower" class="rounded-2xl w-full md:w-1/2">
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-bold mb-4 text-center md:text-left">My Promise to Me and "You"</h2>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed text-center md:text-left">
+                            When we finally INSYAALLAH meet, I hope you find peace and ease in my presence. I promise ON MY LIFE to listen and to always show up for you. My love for you won't be something I just say; it will be something I show you every single day through my actions. Hopefully it's gonna be worth every moment of waiting and every effort I'm making HAHAHAHA.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Album Section -->
+            <section class="py-12 md:py-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">A Look into My World</h2>
+                <div class="max-w-xl mx-auto text-center text-gray-600 dark:text-gray-400 mb-8">
+                    <p>
+                        These are some snapshots of my current life, chreshing the memories before seperating with these uncles I found in cikal.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 rounded-3xl p-8 bg-white dark:bg-gray-800 shadow-lg">
+                    <!-- Photo 1 -->
+                    <img src="uploaded:IMG_4890.jpeg-d971f4cc-e9a0-4275-86df-785d230b467d" alt="A group photo" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                    <!-- Photo 2 -->
+                    <img src="uploaded:IMG_4887.jpg-3145f044-564f-4b32-adbe-2534c6271a0a" alt="A group posing in front of a science board" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                    <!-- Photo 3 -->
+                    <img src="uploaded:DSC01651.jpg-cbe0b64e-1610-4f1a-ba17-773542c5e157" alt="A band holding up their guitars" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                    <!-- Photo 4 -->
+                    <img src="uploaded:IMG_0222.jpg-bdfc7f49-cd6a-439d-8b14-602eb9384f8a" alt="Two friends sleeping on a couch" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                    <!-- Photo 5 -->
+                    <img src="uploaded:IMG_0429.jpg-24e4b579-1867-4c63-9163-6001ea9f4011" alt="Two friends covering their faces" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                    <!-- Photo 6 -->
+                    <img src="uploaded:IMG_4585.jpg-28925baf-7017-497d-b915-49d6978af40a" alt="Two friends taking a photo on a rooftop at sunset" class="rounded-xl w-full h-auto object-cover transition-transform transform hover:scale-105">
+                </div>
+            </section>
+
+            <!-- Spotify Soundtrack Section -->
+            <section class="py-12 md:py-24">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Our Soundtrack</h2>
+                <div class="max-w-xl mx-auto text-center text-gray-600 dark:text-gray-400 mb-8">
+                    <p>
+                        This is a song that holds a special meaning to me right now, imagining the future life i'll possibly hold and could play on guitar only for "You". 
+                    </p>
+                    <p class="mt-2 text-sm italic">
+            
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-lg p-8 flex justify-center">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/42ieuRE6r1tSyxDYnLFLWz?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </section>
+
+        </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-6 text-gray-500 dark:text-gray-400 text-sm">
+        <p>This note is waiting for you.</p>
+    </footer>
+
+    <script>
+        // Dark mode toggle functionality
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+        } else {
+            htmlElement.classList.remove('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>
